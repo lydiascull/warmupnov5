@@ -1,0 +1,17 @@
+.box {
+    height: 100px;
+    width: 100px;
+    background-color: violet;
+    transition: all 300ms;
+}
+
+.box:hover {
+    background-color: lightblue;
+    width: 200px;
+    height: 200px;
+
+}
+
+.box:active {
+    background-color: lightgreen;
+}
